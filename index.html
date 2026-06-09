@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>mandelbrot-explorer</title>
+<style>
+  body { margin: 0; background: #05060a; color: #ccc; font-family: system-ui, sans-serif; text-align: center; }
+  h1 { padding-top: 16px; margin: 0 0 4px; }
+  p { margin: 0 0 12px; color: #888; font-size: 14px; }
+  canvas { display: block; margin: 0 auto; cursor: crosshair; image-rendering: pixelated; }
+  button { font-size: 14px; padding: 6px 14px; margin: 0 4px 12px; }
+</style>
+<h1>mandelbrot-explorer</h1>
+<p>click to zoom in, shift-click to zoom out, drag to pan</p>
+<button id="reset">reset view</button>
+<button id="julia">toggle julia mode</button>
+<span id="info" style="color:#888; font-size: 13px;"></span>
+<canvas id="c" width="640" height="480"></canvas>
+<script src="mandelbrot.js"></script>
