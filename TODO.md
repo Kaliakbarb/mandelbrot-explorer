@@ -2,3 +2,4 @@
 
 - [ ] handle unicode input
 - [ ] add tests
+- [ ] add colors to output
