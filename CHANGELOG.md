@@ -2,3 +2,4 @@
 
 - fix input parsing
 - polish main loop
+- tighten main loop
