@@ -4,3 +4,4 @@
 - polish main loop
 - tighten main loop
 - adjust naming
+- improve output formatting
