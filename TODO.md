@@ -5,3 +5,4 @@
 - [ ] add colors to output
 - [ ] refactor into modules
 - [ ] keyboard shortcuts
+- [ ] better error messages
