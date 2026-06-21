@@ -5,3 +5,4 @@
 - tighten main loop
 - adjust naming
 - improve output formatting
+- improve startup flow
