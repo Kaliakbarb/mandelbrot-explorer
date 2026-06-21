@@ -6,3 +6,4 @@
 - adjust naming
 - improve output formatting
 - improve startup flow
+- adjust edge case handling
