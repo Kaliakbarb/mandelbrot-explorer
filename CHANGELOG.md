@@ -10,3 +10,4 @@
 - refine naming
 - clean up naming
 - polish startup flow
+- simplify naming
