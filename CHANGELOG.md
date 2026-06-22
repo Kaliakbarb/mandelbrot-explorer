@@ -9,3 +9,4 @@
 - adjust edge case handling
 - refine naming
 - clean up naming
+- polish startup flow
