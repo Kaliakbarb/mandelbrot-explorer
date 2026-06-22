@@ -6,3 +6,4 @@
 - [ ] refactor into modules
 - [ ] keyboard shortcuts
 - [ ] better error messages
+- [ ] performance pass
