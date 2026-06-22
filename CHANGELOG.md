@@ -8,3 +8,4 @@
 - improve startup flow
 - adjust edge case handling
 - refine naming
+- clean up naming
