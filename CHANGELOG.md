@@ -11,3 +11,4 @@
 - clean up naming
 - polish startup flow
 - simplify naming
+- refine startup flow
