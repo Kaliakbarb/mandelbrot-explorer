@@ -8,3 +8,4 @@
 - [ ] better error messages
 - [ ] performance pass
 - [ ] support a config file
+- [ ] dark mode
