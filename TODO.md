@@ -31,3 +31,4 @@
 - [ ] handle unicode input
 - [ ] add tests
 - [ ] add examples to the readme
+- [ ] add examples to the readme
