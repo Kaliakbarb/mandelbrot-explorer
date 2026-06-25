@@ -30,3 +30,4 @@
 - [ ] publish a small demo
 - [ ] handle unicode input
 - [ ] add tests
+- [ ] add examples to the readme
