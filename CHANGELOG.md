@@ -49,3 +49,4 @@
 - polish docs wording
 - refine help text
 - fix output formatting
+- clean up config handling
