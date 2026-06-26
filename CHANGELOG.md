@@ -48,3 +48,4 @@
 - simplify state handling
 - polish docs wording
 - refine help text
+- fix output formatting
