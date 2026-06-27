@@ -34,3 +34,4 @@
 - [ ] add examples to the readme
 - [ ] add examples to the readme
 - [ ] publish a small demo
+- [ ] support a config file
