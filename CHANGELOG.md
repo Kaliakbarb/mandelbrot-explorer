@@ -52,3 +52,4 @@
 - clean up config handling
 - tweak error handling
 - tweak output formatting
+- polish validation
