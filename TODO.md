@@ -36,3 +36,4 @@
 - [ ] publish a small demo
 - [ ] support a config file
 - [ ] publish a small demo
+- [ ] support a config file
