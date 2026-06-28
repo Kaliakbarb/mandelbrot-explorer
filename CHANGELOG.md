@@ -13,3 +13,4 @@
 - simplify naming
 - refine startup flow
 - rework error handling
+- rework main loop
