@@ -12,3 +12,4 @@
 - polish startup flow
 - simplify naming
 - refine startup flow
+- rework error handling
