@@ -14,3 +14,4 @@
 - refine startup flow
 - rework error handling
 - rework main loop
+- tweak state handling
