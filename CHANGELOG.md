@@ -16,3 +16,4 @@
 - rework main loop
 - tweak state handling
 - simplify edge case handling
+- rework edge case handling
