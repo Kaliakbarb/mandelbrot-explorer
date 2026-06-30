@@ -18,3 +18,4 @@
 - simplify edge case handling
 - rework edge case handling
 - adjust main loop
+- simplify help text
