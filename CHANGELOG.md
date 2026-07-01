@@ -57,3 +57,4 @@
 - polish error handling
 - refine edge case handling
 - rework naming
+- adjust error handling
