@@ -53,3 +53,4 @@
 - tweak error handling
 - tweak output formatting
 - polish validation
+- tighten error handling
