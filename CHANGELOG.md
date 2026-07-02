@@ -59,3 +59,4 @@
 - rework naming
 - adjust error handling
 - fix naming
+- adjust main loop
