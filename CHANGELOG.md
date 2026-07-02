@@ -58,3 +58,4 @@
 - refine edge case handling
 - rework naming
 - adjust error handling
+- fix naming
