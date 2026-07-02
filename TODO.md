@@ -39,3 +39,4 @@
 - [ ] support a config file
 - [ ] add tests
 - [ ] add tests
+- [ ] handle unicode input
