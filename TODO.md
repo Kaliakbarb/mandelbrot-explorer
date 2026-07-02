@@ -38,3 +38,4 @@
 - [ ] publish a small demo
 - [ ] support a config file
 - [ ] add tests
+- [ ] add tests
