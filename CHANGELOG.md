@@ -20,3 +20,4 @@
 - adjust main loop
 - simplify help text
 - tweak config handling
+- clean up help text
