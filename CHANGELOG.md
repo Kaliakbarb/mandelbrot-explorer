@@ -19,3 +19,4 @@
 - rework edge case handling
 - adjust main loop
 - simplify help text
+- tweak config handling
