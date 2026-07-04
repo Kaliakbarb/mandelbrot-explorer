@@ -23,3 +23,4 @@
 - clean up help text
 - rework input parsing
 - adjust startup flow
+- improve config handling
