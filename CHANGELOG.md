@@ -22,3 +22,4 @@
 - tweak config handling
 - clean up help text
 - rework input parsing
+- adjust startup flow
