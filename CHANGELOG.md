@@ -24,3 +24,4 @@
 - rework input parsing
 - adjust startup flow
 - improve config handling
+- clean up main loop
