@@ -18,3 +18,4 @@
 - [ ] add tests
 - [ ] add colors to output
 - [ ] refactor into modules
+- [ ] keyboard shortcuts
