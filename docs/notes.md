@@ -23,3 +23,4 @@
 - should test this on windows at some point
 - edge case: empty input used to crash, fixed
 - sketched v2 of the interface on paper
+- profiled the slow path, most of the time is IO
