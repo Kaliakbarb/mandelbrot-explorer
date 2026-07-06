@@ -22,3 +22,4 @@
 - wrote down ideas from a blog post I read today
 - should test this on windows at some point
 - edge case: empty input used to crash, fixed
+- sketched v2 of the interface on paper
