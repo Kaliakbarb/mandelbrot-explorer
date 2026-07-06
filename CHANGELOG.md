@@ -25,3 +25,4 @@
 - adjust startup flow
 - improve config handling
 - clean up main loop
+- fix validation
