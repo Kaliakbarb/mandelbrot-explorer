@@ -27,3 +27,4 @@
 - clean up main loop
 - fix validation
 - improve naming
+- tighten config handling
