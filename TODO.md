@@ -21,3 +21,4 @@
 - [ ] keyboard shortcuts
 - [ ] better error messages
 - [ ] performance pass
+- [ ] support a config file
