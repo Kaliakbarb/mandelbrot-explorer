@@ -26,3 +26,4 @@
 - profiled the slow path, most of the time is IO
 - thought about a plugin system - overkill for now
 - renamed things until the code read like a sentence
+- removed dead code left from the prototype
