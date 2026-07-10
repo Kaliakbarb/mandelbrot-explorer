@@ -28,3 +28,4 @@
 - fix validation
 - improve naming
 - tighten config handling
+- improve help text
