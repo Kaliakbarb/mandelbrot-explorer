@@ -29,3 +29,4 @@
 - improve naming
 - tighten config handling
 - improve help text
+- fix state handling
