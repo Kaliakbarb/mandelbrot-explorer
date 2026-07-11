@@ -31,3 +31,4 @@
 - improve help text
 - fix state handling
 - refine config handling
+- adjust help text
