@@ -32,3 +32,4 @@
 - fix state handling
 - refine config handling
 - adjust help text
+- tighten state handling
