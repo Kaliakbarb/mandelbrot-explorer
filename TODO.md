@@ -23,3 +23,4 @@
 - [ ] performance pass
 - [ ] support a config file
 - [ ] dark mode
+- [ ] add a CI workflow
