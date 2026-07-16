@@ -28,3 +28,4 @@
 - renamed things until the code read like a sentence
 - removed dead code left from the prototype
 - found a nicer color palette, may switch later
+- tried an alternative layout, kept the simple one
