@@ -60,3 +60,4 @@
 - adjust error handling
 - fix naming
 - adjust main loop
+- tweak color palette bands
