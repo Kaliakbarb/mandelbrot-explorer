@@ -62,3 +62,4 @@
 - adjust main loop
 - tweak color palette bands
 - fix pan drift at deep zoom
+- todo: add keyboard zoom shortcuts
