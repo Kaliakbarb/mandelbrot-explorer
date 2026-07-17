@@ -61,3 +61,4 @@
 - fix naming
 - adjust main loop
 - tweak color palette bands
+- fix pan drift at deep zoom
