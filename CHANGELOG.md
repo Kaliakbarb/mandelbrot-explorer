@@ -63,3 +63,4 @@
 - tweak color palette bands
 - fix pan drift at deep zoom
 - todo: add keyboard zoom shortcuts
+- polish readme wording
