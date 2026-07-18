@@ -39,3 +39,4 @@
 - clean up edge case handling
 - tighten output formatting
 - clean up output formatting
+- fix docs wording
