@@ -42,3 +42,4 @@
 - fix docs wording
 - improve main loop
 - tighten input parsing
+- rework startup flow
