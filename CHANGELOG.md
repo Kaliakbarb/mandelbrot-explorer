@@ -34,3 +34,4 @@
 - adjust help text
 - tighten state handling
 - polish state handling
+- tighten help text
