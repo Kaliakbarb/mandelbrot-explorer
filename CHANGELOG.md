@@ -35,3 +35,4 @@
 - tighten state handling
 - polish state handling
 - tighten help text
+- refine main loop
