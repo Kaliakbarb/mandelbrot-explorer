@@ -26,3 +26,4 @@
 - [ ] add a CI workflow
 - [ ] package it properly
 - [ ] add examples to the readme
+- [ ] add screenshots to the readme
