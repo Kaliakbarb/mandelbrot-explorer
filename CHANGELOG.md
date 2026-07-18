@@ -40,3 +40,4 @@
 - tighten output formatting
 - clean up output formatting
 - fix docs wording
+- improve main loop
