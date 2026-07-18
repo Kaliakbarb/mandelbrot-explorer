@@ -37,3 +37,4 @@
 - tighten help text
 - refine main loop
 - clean up edge case handling
+- tighten output formatting
