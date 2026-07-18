@@ -41,3 +41,4 @@
 - clean up output formatting
 - fix docs wording
 - improve main loop
+- tighten input parsing
