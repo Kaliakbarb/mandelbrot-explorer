@@ -45,3 +45,4 @@
 - rework startup flow
 - polish output formatting
 - simplify config handling
+- simplify state handling
