@@ -44,3 +44,4 @@
 - tighten input parsing
 - rework startup flow
 - polish output formatting
+- simplify config handling
