@@ -43,3 +43,4 @@
 - improve main loop
 - tighten input parsing
 - rework startup flow
+- polish output formatting
