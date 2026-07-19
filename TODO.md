@@ -28,3 +28,4 @@
 - [ ] add examples to the readme
 - [ ] add screenshots to the readme
 - [ ] publish a small demo
+- [ ] handle unicode input
