@@ -46,3 +46,4 @@
 - polish output formatting
 - simplify config handling
 - simplify state handling
+- polish docs wording
